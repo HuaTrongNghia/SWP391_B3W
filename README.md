@@ -58,11 +58,10 @@ BACKEND/
 │   └── modules/                     Mỗi module gồm controller / dto / entity / repository / service
 │       ├── auth/            Đăng nhập, tài khoản, người dùng, phân công nhân viên
 │       ├── horse/           Hồ sơ ngựa, giấy tờ đăng ký
-│       ├── stable/          Chuồng và khu chuồng
 │       ├── training/        Giáo án, buổi tập, chỉ số
 │       ├── care/            Việc chăm sóc hằng ngày
 │       ├── medical/         Ca bệnh, phác đồ, tiêm phòng, khám trước thi đấu
-│       ├── nutrition/       Thực đơn, đổi khẩu phần, cấp thức ăn
+│       ├── nutrition/       Thực đơn, đổi khẩu phần, cấp thức ăn, chuồng
 │       ├── inventory/       Kho, cấp phát, yêu cầu vật tư, đơn nhập, kiểm kê
 │       ├── tournament/      Giải đấu, đề xuất thi đấu
 │       ├── finance/         Hóa đơn, VNPay, hoàn tiền, báo cáo tài chính
